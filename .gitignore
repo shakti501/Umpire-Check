@@ -1,0 +1,23 @@
+# Never commit API keys or local environment files
+.env
+.env.*
+!.env.example
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Locally generated embeddings and lawbook data
+cricket.index
+chunks.json
+cricket_laws.pdf
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
